@@ -1,0 +1,20 @@
+[37b4e2d82900d5e94b8da524fbeb33c0]	football	
+[276f8db0b86edaa7fc805516c852c889]	baseball
+[0ed2b406efc231be1270e405e86ca14a]	washington	
+[d96e9c5b66270557797cd9a81ae10309]	Answered
+[b0ce0b49f97d8a86489af489955d5605]	scotland	
+[9c49e8d56fff8886033289de134e2dc4]	SCOTLAND
+[3de177cbd4543b1321b2697415fd97f4]	hearts	
+[77afc788df1a08cdd7e34a5a49998053]	dundee
+[BB52AEB112DEC1F523B47E0B1BE60AED]	foxtrot	
+[5bdf74912a51c34815f11e9a3d20b609]	encrypytion
+[ede997b0caf2ec398110d79d9eba38bb]	terminal	
+[09c9ea004b0c0822b75bdec322b90ff4]	Waterfall
+[7ec2e64e5b59131de4f9b95c7dd4ca37]	rifle	
+[b78edab0f52e0d6c195fd0d8c5709d26]	Iceland
+[292c9debd8a8e646860496c6de24a8a7]	jim carey	
+[27db600b408814bac570d2fa2993f79b]	david bowie
+[c151bdc65f6388dc8612a38047a39b3e]	oxford university	
+[356f69490d1752c3a72f759a4626c0b7]	I have a cold
+[beeb75760d854daa825c04e9b04c17c7]	My brain hurts!	
+[5326f63d6ebe122c6c2925d9bed8e5dd]	security and forensics
